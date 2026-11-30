@@ -7,7 +7,7 @@ Full-Stack Software Developer & Technical Architect
 
 I am a passionate Software Developer specializing in building production-grade enterprise SaaS platforms and real-time applications. My expertise lies in designing complex backend architectures and modern mobile/web interfaces. I work extensively with the VILT stack (Vue, Inertia, Laravel, Tailwind), NestJS, React Native, Docker, and PostgreSQL. I focus on writing clean, scalable code and delivering high-performance solutions with minimalist, professional UI/UX designs.
 
-* 🌍  I'm based in Aleppo
+* 🌍  I'm based in syria
 * 🖥️  See my portfolio at [instagram](http://www.instagram.com/ibrahem.dev)
 * ✉️  You can contact me at [ibrahem.assad.31@gmail.com](mailto:ibrahem.assad.31@gmail.com)
 * 🚀  I'm currently working on [Architecting scalable real-time systems for enterprise and commercial applications.](http://seyyitdentlab.com)
